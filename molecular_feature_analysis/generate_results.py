@@ -634,9 +634,11 @@ def plot_segment_composition(raw_dfs: Dict[str, pd.DataFrame]) -> Path:
     out_file = RESULTS / "segment_counts_4panel.png"
     out_pdf = RESULTS / "segment_counts_4panel.pdf"
     out_svg = RESULTS / "segment_counts_4panel.svg"
+    out_tif = RESULTS / "figureS11_segment_counts_4panel.tif"
     fig.savefig(out_file, dpi=300, bbox_inches="tight", pad_inches=0.08)
     fig.savefig(out_pdf, bbox_inches="tight", pad_inches=0.08)
     fig.savefig(out_svg, bbox_inches="tight", pad_inches=0.08)
+    fig.savefig(out_tif, dpi=800, bbox_inches="tight", pad_inches=0.08)
     plt.close(fig)
     return out_file
 

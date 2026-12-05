@@ -291,6 +291,7 @@ def plot_single_candidate(row,
             verticalalignment='top',
             bbox=dict(boxstyle='square', facecolor='#e09312', alpha=0.5))
   plt.show()
+  return fig, ax
 
 
 def plot_restricted_only(row,
